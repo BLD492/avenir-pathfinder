@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+- AI orientation analysis lives in src/lib/orientation.functions.ts via @lovable.dev/ai-gateway Responses with a strict JSON schema; keeps prompts server-side.
+- Site name comes from SITE_NAME in src/lib/site.ts so renaming is one edit (also update __root head titles).
+- Questionnaire answers are not stored yet (no accounts); add Cloud tables only when saving results is requested.
